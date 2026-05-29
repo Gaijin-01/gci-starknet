@@ -1,0 +1,25 @@
+# Starknet/Cairo build artifacts
+target/
+
+# VS Code
+.vscode/
+
+# IDE
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python (if any)
+__pycache__/
+*.pyc
+.env
+
+# Starknet build outputs (generated during build)
+*.json
+
+# snforge test cache
+.snfoundry_cache/target/
+tests/
